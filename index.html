@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="ro-RO" data-site="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Calculator microîntreprindere 2026: impozit 1% și e-Factura B2C</title>
+<meta name="description" content="Din 2026 impozitul pe microîntreprindere este 1%, cota de 3% a dispărut, plafonul a scăzut la 100.000 € (509.850 lei) și e-Factura B2C se transmite în 5 zile lucrătoare. Calculează impozitul, comparația cu impozitul pe profit 16% și riscul de amendă.">
+<link rel="canonical" href="https://jwrkh0943-ctrl.github.io/ro-calc/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-adsense-account" content="ca-pub-2935953160873995">
+<meta name="theme-color" content="#002b7f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MicroFiscal RO">
+<meta property="og:title" content="Micro 2026: 1% din venituri, prag 100.000 € și e-Factura B2C în 5 zile">
+<meta property="og:description" content="Impozitul pe microîntreprindere, comparat cu impozitul pe profit de 16% și cu regimul din 2025 (1%/3%). Plus termenul e-Factura și amenzile pe categorii de contribuabil.">
+<meta property="og:url" content="https://jwrkh0943-ctrl.github.io/ro-calc/">
+<meta property="og:locale" content="ro_RO">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23002b7f'/%3E%3Ctext x='32' y='44' font-size='25' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23fcd116'%3ERO%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<style>
+:root{--brand:#002b7f;--brand-dark:#002b7f;--accent:#a67c00;--accent-soft:#fdf6e3}
+@media (prefers-color-scheme:dark){:root{--brand:#a8bce8;--brand-dark:#8aa2db;--accent:#e8c56a;--accent-soft:#2a2312}}
+@media(max-width:420px){
+  .result-tbl{font-size:12.3px}
+  .result-tbl th,.result-tbl td{padding:8px 3px}
+  .result-tbl small{font-size:10.4px}
+  .result-tbl td.r{white-space:nowrap}
+  .kpi dd{font-size:15px}
+}
+
+@media(max-width:560px){
+  .result-tbl{table-layout:fixed}
+  .result-tbl th,.result-tbl td{overflow-wrap:anywhere;word-break:break-word}
+  .result-tbl td.r{white-space:normal}
+  .tbl-wrap .srctbl{min-width:480px;font-size:12.4px}
+  .tbl-wrap .srctbl th,.tbl-wrap .srctbl td{padding:7px 6px}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebApplication",
+  "name":"Calculator microîntreprindere 2026 (România)",
+  "url":"https://jwrkh0943-ctrl.github.io/ro-calc/",
+  "applicationCategory":"FinanceApplication",
+  "operatingSystem":"Any browser",
+  "inLanguage":"ro-RO",
+  "isAccessibleForFree":true,
+  "offers":{"@type":"Offer","price":"0","priceCurrency":"RON"},
+  "description":"Calculează impozitul pe veniturile microîntreprinderii la cota unică de 1% din 2026, verifică plafonul de 100.000 euro (509.850 lei) și condiția de salariat, compară cu impozitul pe profit de 16% și cu regimul 1%/3% din 2025, și arată termenul și amenzile pentru e-Factura B2C.",
+  "featureList":["Cota unică 1% din 2026","Plafon 100.000 euro = 509.850 lei la cursul BNR din 31.12.2025","Comparație cu impozitul pe profit 16%","Comparație cu regimul 2025: 1% până la 60.000 euro, 3% peste","Dividend net după impozitul de 16%","Termen e-Factura: 5 zile lucrătoare","Amenzi pe categorii de contribuabil"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"BreadcrumbList",
+  "itemListElement":[
+    {"@type":"ListItem","position":1,"name":"MicroFiscal RO","item":"https://jwrkh0943-ctrl.github.io/ro-calc/"},
+    {"@type":"ListItem","position":2,"name":"Calculator microîntreprindere și e-Factura 2026","item":"https://jwrkh0943-ctrl.github.io/ro-calc/"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"Cât este impozitul pe microîntreprindere în 2026?","acceptedAnswer":{"@type":"Answer","text":"1% din veniturile care constituie baza impozabilă, printr-o cotă unică introdusă de OUG 89/2025 de la 1 ianuarie 2026. Cota de 3% a fost eliminată, la fel și diferențierea pe coduri CAEN."}},
+    {"@type":"Question","name":"Care este plafonul de venituri în 2026?","acceptedAnswer":{"@type":"Answer","text":"100.000 euro echivalent în lei, calculat la cursul BNR de la închiderea exercițiului în care s-au înregistrat veniturile. Pentru intrarea în 2026 se folosește cursul din 31 decembrie 2025, 5,0985 lei/euro, adică 509.850 lei. Se adună și veniturile întreprinderilor legate."}},
+    {"@type":"Question","name":"Ce se întâmplă dacă depășesc plafonul în cursul anului?","acceptedAnswer":{"@type":"Answer","text":"Treci la impozitul pe profit de 16% începând cu trimestrul în care ai depășit plafonul, fără recalcularea trimestrelor anterioare. Dacă nu mai îndeplinești condiția de salariat, impozitul pe profit se aplică din trimestrul următor."}},
+    {"@type":"Question","name":"Mai am nevoie de un salariat?","acceptedAnswer":{"@type":"Answer","text":"Da. Condiția este cel puțin un salariat cu normă întreagă, sau contracte cu timp parțial care însumează o normă întreagă, sau un contract de administrare ori mandat cu remunerație de cel puțin salariul minim brut. Firmele noi au 90 de zile de la înregistrare pentru a angaja, dacă au fost înființate după 25 februarie 2026."}},
+    {"@type":"Question","name":"Când se transmite factura B2C în e-Factura?","acceptedAnswer":{"@type":"Answer","text":"În 5 zile lucrătoare de la data emiterii facturii, dar nu mai târziu de 5 zile lucrătoare de la termenul de emitere prevăzut de Codul fiscal. Regula se aplică din 1 ianuarie 2026; înainte erau 5 zile calendaristice. Obligația B2C există din 1 ianuarie 2025."}},
+    {"@type":"Question","name":"Ce amendă risc dacă nu transmit facturile B2C?","acceptedAnswer":{"@type":"Answer","text":"De la 1.000 la 2.500 lei pentru persoanele juridice mici și persoanele fizice, 2.500–5.000 lei pentru contribuabilii mijlocii și 5.000–10.000 lei pentru cei mari, pentru facturile întârziate într-o lună calendaristică. Nu se poate plăti jumătate din minimul amenzii în 15 zile."}},
+    {"@type":"Question","name":"Ce cod folosesc dacă clientul nu are cod fiscal?","acceptedAnswer":{"@type":"Answer","text":"Un cod format din 13 cifre de zero în câmpul de identificare a beneficiarului. Persoana fizică ce se identifică prin CNP intră tot în relația B2C. Furnizorii care se identifică fiscal prin CNP nu mai au obligația e-Factura de la 1 iunie 2026."}},
+    {"@type":"Question","name":"Este mai avantajos micro sau impozit pe profit?","acceptedAnswer":{"@type":"Answer","text":"Depinde de marjă. Cu 1% din venituri față de 16% din profit, pragul de echilibru este o marjă de 6,25%. Sub această marjă, impozitul pe profit este mai mic; peste ea, micro este mai avantajos, atât timp cât încape în plafon și îndeplinește condițiile."}}
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#calc">Sari la calculator</a>
+
+<header class="site-header">
+  <div class="head-inner">
+    <a class="brand" href="./"><span class="brand-mark">RO</span><span class="full">MicroFiscal RO</span></a>
+    <nav class="nav" aria-label="Meniu">
+      <a href="#calc" aria-current="page">Calculator</a>
+      <a href="#schimbari" class="opt">Ce s-a schimbat</a>
+      <a href="#efactura" class="opt">e-Factura</a>
+      <a href="#intrebari">Întrebări</a>
+      <a href="#surse">Surse</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+  <section class="hero">
+    <span class="eyebrow"><span class="dot"></span>OUG 89/2025 · de la 1 ianuarie 2026</span>
+    <h1>Impozitul pe micro este <span class="hl">1% din venituri</span>. Cota de 3% a dispărut, iar plafonul a scăzut la 100.000 €.</h1>
+    <p class="lede">Din 2026 microîntreprinderea plătește o cotă unică de 1%, indiferent de domeniu. Plafonul de venituri a scăzut de la 250.000 € la 100.000 €, adică 509.850 lei la cursul BNR din 31 decembrie 2025. Introdu veniturile și cheltuielile pentru a vedea impozitul, comparația cu impozitul pe profit de 16% și ce rămâne de distribuit.</p>
+    <div class="hero-meta">
+      <span>✅ Verificat 4 decembrie 2026</span>
+      <span>🔒 Calculul rulează în browser</span>
+      <span>RON · curs BNR 5,0985 lei/EUR</span>
+    </div>
+  </section>
+
+  <div class="answer" id="answer" aria-live="polite">
+    <div class="big"><small>Impozit pe microîntreprindere</small><span id="ansTax">0 lei</span></div>
+    <div class="txt" id="ansText">Introdu veniturile pentru a vedea impozitul de 1% și comparația cu impozitul pe profit.</div>
+  </div>
+
+  <section class="section" id="calc">
+    <h2>Impozitul tău în 2026, comparat cu 2025 și cu impozitul pe profit</h2>
+    <p class="sub">Cota unică de 1%. Plafon 509.850 lei. Condiția de salariat se verifică separat.</p>
+
+    <div class="calc-wrap">
+      <div class="card calc-card">
+        <h2>Datele firmei</h2>
+        <p class="calc-sub">Venituri care intră în baza impozabilă, după scăderea categoriilor excluse de art. 53 din Codul fiscal.</p>
+
+        <div class="field">
+          <label for="venituri">Venituri anuale <span class="hint">baza impozabilă</span></label>
+          <div class="input-row"><input id="venituri" type="number" inputmode="decimal" min="0" step="10000" value="450000"><span class="unit">lei / an</span></div>
+          <div class="chips" data-target="venituri">
+            <button class="chip" data-v="280000" type="button">280.000</button>
+            <button class="chip" data-v="450000" type="button">450.000</button>
+            <button class="chip" data-v="509850" type="button">509.850</button>
+            <button class="chip" data-v="700000" type="button">700.000</button>
+          </div>
+          <div class="field-note" id="plafonNote">Plafonul de 100.000 € este 509.850 lei.</div>
+        </div>
+
+        <div class="field">
+          <label for="cheltuieli">Cheltuieli deductibile <span class="hint">anuale</span></label>
+          <div class="input-row"><input id="cheltuieli" type="number" inputmode="decimal" min="0" step="10000" value="360000"><span class="unit">lei / an</span></div>
+          <div class="field-note">Se folosesc pentru impozitul pe profit de 16%. Marja = (venituri − cheltuieli) ÷ venituri.</div>
+        </div>
+
+        <label class="check" for="salariat"><input id="salariat" type="checkbox" checked><span>Am cel puțin un salariat cu normă întreagă<small>Sau contracte parțiale care însumează o normă întreagă, ori contract de administrare cu remunerație de cel puțin salariul minim.</small></span></label>
+
+        <label class="check" for="legat"><input id="legat" type="checkbox"><span>Există firme legate cu venituri cumulate peste plafon<small>Plafonul se verifică pe suma veniturilor firmei și ale întreprinderilor legate.</small></span></label>
+
+        <div class="field">
+          <label for="categ">Categoria ta de contribuabil <span class="hint">pentru amenzi</span></label>
+          <div class="input-row"><select id="categ">
+            <option value="mic" selected>Mică / altă persoană juridică</option>
+            <option value="mijlociu">Mijlocie</option>
+            <option value="mare">Mare</option>
+          </select></div>
+          <div class="field-note">Afectează intervalul amenzii e-Factura, nu impozitul.</div>
+        </div>
+
+        <div class="actions">
+          <button class="btn btn-primary" id="copyBtn" type="button">Copiază rezultatul</button>
+          <button class="btn btn-ghost" id="resetBtn" type="button">Resetează</button>
+        </div>
+        <p class="field-note" style="margin-top:10px">Totul se calculează în acest tab. Fără cont, fără încărcare.</p>
+      </div>
+
+      <div class="card result-card" id="roResult">
+        <div class="result-head">
+          <div class="rh-label">Impozit datorat în 2026</div>
+          <div class="rh-value" id="bigTax">0 lei</div>
+          <div class="rh-sub" id="bigSub">regim microîntreprindere</div>
+          <span class="rh-pill" id="bigPill">—</span>
+        </div>
+        <div class="result-body">
+          <ul class="kpis">
+            <li class="kpi"><dt>Cotă efectivă din venituri</dt><dd id="kEf">—</dd></li>
+            <li class="kpi"><dt>Impozit pe profit 16%</dt><dd id="kProfit">—</dd></li>
+            <li class="kpi"><dt>Diferență micro vs profit</dt><dd id="kDiff">—</dd></li>
+            <li class="kpi"><dt>Marjă de echilibru</dt><dd id="kBreak">6,25 %</dd></li>
+          </ul>
+
+          <table class="result-tbl">
+            <thead><tr><th>Calcul</th><th class="r">2025</th><th class="r">2026</th></tr></thead>
+            <tbody>
+              <tr><td>Cotă aplicată</td><td class="r" id="rRate25">—</td><td class="r" id="rRate26">—</td></tr>
+              <tr><td>Impozit micro</td><td class="r" id="rMicro25">—</td><td class="r" id="rMicro26">—</td></tr>
+              <tr><td>Impozit pe profit 16%</td><td class="r" id="rProfit25">—</td><td class="r" id="rProfit26">—</td></tr>
+              <tr><td>Plafon de venituri</td><td class="r" id="rCap25">—</td><td class="r" id="rCap26">—</td></tr>
+              <tr class="total"><td>Regim posibil</td><td class="r" id="rReg25">—</td><td class="r" id="rReg26">—</td></tr>
+            </tbody>
+          </table>
+
+          <table class="result-tbl">
+            <thead><tr><th>Bani la asociat</th><th class="r">Micro 2026</th><th class="r">Profit 16%</th></tr></thead>
+            <tbody>
+              <tr><td>Profit înainte de impozit</td><td class="r" id="dProfit">—</td><td class="r" id="dProfit2">—</td></tr>
+              <tr><td>Impozit companie</td><td class="r" id="dTaxMicro">—</td><td class="r" id="dTaxProfit">—</td></tr>
+              <tr><td>Profit după impozit</td><td class="r" id="dAfterMicro">—</td><td class="r" id="dAfterProfit">—</td></tr>
+              <tr><td>Impozit dividend 16%</td><td class="r" id="dDivMicro">—</td><td class="r" id="dDivProfit">—</td></tr>
+              <tr class="total"><td>Dividend net încasat</td><td class="r" id="dNetMicro">—</td><td class="r" id="dNetProfit">—</td></tr>
+            </tbody>
+          </table>
+
+          <div class="callout" id="regimeNote">Verificarea condițiilor apare aici.</div>
+        </div>
+        <div class="result-foot"><span>Impozit micro 1%</span><span>Profit 16% · dividend 16%</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="efactura">
+    <div class="prose">
+      <h2>e-Factura B2C: termen de 5 zile lucrătoare și amenzi</h2>
+      <p>Facturile către persoane fizice se transmit în RO e-Factura din 1 ianuarie 2025. Din 1 iulie 2025 se aplică și sancțiuni. Din 1 ianuarie 2026 termenul s-a schimbat din 5 zile calendaristice în <b>5 zile lucrătoare</b> de la data emiterii facturii, dar nu mai târziu de 5 zile lucrătoare de la termenul de emitere din Codul fiscal.</p>
+
+      <div class="tbl-wrap">
+        <table class="srctbl">
+          <thead><tr><th>Perioadă</th><th>Obligația B2C</th><th>Termen</th></tr></thead>
+          <tbody>
+            <tr><td>1 iulie – 31 decembrie 2024</td><td>Opțională</td><td>5 zile calendaristice</td></tr>
+            <tr><td>1 ianuarie – 30 iunie 2025</td><td>Obligatorie, fără sancțiuni</td><td>5 zile calendaristice</td></tr>
+            <tr><td>1 iulie – 31 decembrie 2025</td><td>Obligatorie, cu sancțiuni</td><td>5 zile calendaristice</td></tr>
+            <tr><td>Din 1 ianuarie 2026</td><td>Obligatorie, cu sancțiuni</td><td>5 zile lucrătoare</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Calculează termenul pentru o factură</h3>
+      <div class="card" style="padding:18px 18px 6px;margin:16px 0">
+        <div class="field">
+          <label for="dataFactura">Data emiterii facturii</label>
+          <div class="input-row"><input id="dataFactura" type="date" value="2026-12-04"></div>
+        </div>
+        <p class="field-note" style="margin:0 0 14px">Se numără zilele lucrătoare de luni până vineri, începând cu ziua următoare emiterii. Sărbătorile legale prelungesc termenul și nu sunt incluse în acest calcul automat.</p>
+        <div class="callout" id="deadlineNote">Termenul apare aici.</div>
+      </div>
+
+      <h3>Amenzi pentru netransmitere sau întârziere</h3>
+      <div class="tbl-wrap">
+        <table class="srctbl">
+          <thead><tr><th>Categorie</th><th class="r">Amendă</th></tr></thead>
+          <tbody>
+            <tr><td>Contribuabili mari</td><td class="r">5.000 – 10.000 lei</td></tr>
+            <tr><td>Contribuabili mijlocii</td><td class="r">2.500 – 5.000 lei</td></tr>
+            <tr><td>Alte persoane juridice și persoane fizice</td><td class="r">1.000 – 2.500 lei</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Amenda se aplică pentru facturile al căror termen de transmitere cade într-o lună calendaristică. Nu poți plăti jumătate din minimul amenzii în 15 zile, cum se întâmplă la alte contravenții. Separat, în relația B2B, neemiterea prin sistem se sancționează cu <b>15% din valoarea totală a facturii</b>, iar destinatarul care înregistrează o factură primită în afara sistemului riscă aceeași amendă.</p>
+
+      <h3>Cine este B2C și ce cod se folosește</h3>
+      <p>Relația este B2C când clientul este o persoană fizică ce nu se identifică prin niciun cod fiscal sau alege să se identifice prin CNP. Dacă nu există cod fiscal, factura se emite cu un cod format din <b>13 cifre de zero</b> în câmpul beneficiarului. Furnizorii care se identifică fiscal prin CNP nu mai au obligația de transmitere de la 1 iunie 2026, potrivit Legii 88/2026, dar pot opta pentru sistem.</p>
+
+      <h3>Ce se verifică în practică</h3>
+      <ul>
+        <li>Termenul curge de la data facturii, nu de la livrare sau încasare.</li>
+        <li>Weekendul și sărbătorile legale nu consumă termenul.</li>
+        <li>Fiecare factură întârziată este o contravenție distinctă; un lot trimis în ultima zi nu lasă timp pentru corectarea respingerilor.</li>
+        <li>Firmele nerezidente cu doar cod de TVA, fără sediu fix, nu transmit B2C.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="schimbari">
+    <div class="prose">
+      <h2>Ce s-a schimbat la microîntreprindere în 2026</h2>
+      <p>OUG 89/2025 a simplificat radical regimul. În 2025 existau două cote: 1% pentru venituri de până la 60.000 € inclusiv, care nu desfășurau anumite activități, și 3% pentru venituri peste 60.000 € sau pentru activități din lista CAEN (IT, hoteluri, restaurante, cabinete medicale, cabinete juridice). De la 1 ianuarie 2026 există o singură cotă, 1%, iar diferențierea pe CAEN a dispărut.</p>
+
+      <div class="tbl-wrap">
+        <table class="srctbl">
+          <thead><tr><th></th><th class="r">2025</th><th class="r">2026</th></tr></thead>
+          <tbody>
+            <tr><td>Plafon venituri</td><td class="r">250.000 € (1.243.525 lei)</td><td class="r">100.000 € (509.850 lei)</td></tr>
+            <tr><td>Cota pentru venituri ≤ 60.000 €</td><td class="r">1%</td><td class="r">1%</td></tr>
+            <tr><td>Cota pentru venituri &gt; 60.000 €</td><td class="r">3%</td><td class="r">1%</td></tr>
+            <tr><td>Diferențiere pe coduri CAEN</td><td class="r">Da</td><td class="r">Nu</td></tr>
+            <tr><td>Condiția de salariat</td><td class="r">Da</td><td class="r">Da</td></tr>
+            <tr><td>Termen angajare firmă nouă</td><td class="r">30 de zile</td><td class="r">90 de zile (de la 25 februarie 2026)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Cursul de schimb nu este cel din ziua calculului. Pentru 2026 se folosește cursul BNR de la 31 decembrie 2025, <b>5,0985 lei/euro</b>, deci plafonul este 509.850 lei. Pentru 2025 s-a folosit cursul din 31 decembrie 2024, 4,9741 lei/euro: plafonul de 250.000 € a însemnat 1.243.525 lei, iar pragul de 60.000 € a însemnat 298.446 lei.</p>
+
+      <h3>Condițiile cumulative pentru 2026</h3>
+      <ul>
+        <li>Venituri care nu depășesc 100.000 €, cumulate cu cele ale firmelor legate.</li>
+        <li>Capital social deținut de persoane, nu de stat sau de unități administrativ-teritoriale.</li>
+        <li>Nu te afli în dizolvare urmată de lichidare.</li>
+        <li>Ai cel puțin un salariat: normă întreagă, contracte parțiale care însumează o normă întreagă sau contract de administrare ori mandat cu remunerație de cel puțin salariul minim brut.</li>
+        <li>Asociații care dețin peste 25% sunt singura firmă stabilită să aplice regimul micro.</li>
+        <li>Situațiile financiare anuale au fost depuse la termen.</li>
+      </ul>
+
+      <h3>Ieșirea din regim</h3>
+      <p>Dacă depășești 100.000 € în cursul anului, treci la impozitul pe profit din trimestrul în care ai depășit plafonul. Trimestrele anterioare nu se recalculează. Dacă rămâi fără salariat, ai 30 de zile pentru a angaja unul nou; altfel impozitul pe profit se aplică din trimestrul următor. Firmele noi au 90 de zile de la înregistrare.</p>
+
+      <h3>Dividendul: 16% din 2026</h3>
+      <p>Legea 141/2025 a crescut impozitul pe dividende de la 10% la 16% pentru dividendele distribuite începând cu 1 ianuarie 2026. Impozitul este final și se reține la plată. Pentru dividendele distribuite din situații interimare întocmite în 2025 rămâne cota de 10%.</p>
+      <div class="formula">Micro: (profit − 1% × venituri) × 84%
+Profit: profit × 84% × 84%
+Prag de echilibru: 1% ÷ 16% = 6,25% marjă</div>
+    </div>
+  </section>
+
+  <section class="section" id="intrebari">
+    <div class="prose">
+      <h2>Întrebări frecvente</h2>
+      <div class="faq">
+        <details><summary>Cât este impozitul pe micro în 2026?</summary><p>1% din baza impozabilă, o cotă unică. Cota de 3% a fost eliminată de la 1 ianuarie 2026, iar diferențierea pe coduri CAEN nu mai există.</p></details>
+        <details><summary>Mai pot rămâne micro dacă am venituri de 520.000 lei?</summary><p>Nu. Plafonul este 509.850 lei pentru 2026. Treci la impozitul pe profit de 16% din trimestrul în care depășești plafonul.</p></details>
+        <details><summary>Ce se întâmplă dacă plafonul este depășit de firmele legate?</summary><p>Plafonul se verifică pe suma veniturilor firmei și ale întreprinderilor legate. Dacă suma depășește 509.850 lei, niciuna dintre firme nu mai poate aplica regimul micro, dacă depășirea îi este imputabilă.</p></details>
+        <details><summary>Este mai bine micro sau profit?</summary><p>La o marjă de 6,25%, cele două sunt egale. Sub 6,25% profitul este mai avantajos; peste, microul este mai avantajos, atât timp cât încape în plafon. La venituri de 450.000 lei și o marjă de 20%, microul plătește 4.500 lei, iar impozitul pe profit 14.400 lei — o economie de 9.900 lei.</p></details>
+        <details><summary>Dividendul se impozitează cu 16%?</summary><p>Da, pentru dividendele distribuite începând cu 1 ianuarie 2026, conform Legii 141/2025. Impozitul este final.</p></details>
+        <details><summary>Ce amendă risc pentru e-Factura B2C?</summary><p>1.000–2.500 lei pentru firmele mici și persoanele fizice, 2.500–5.000 lei pentru contribuabilii mijlocii, 5.000–10.000 lei pentru cei mari, pentru facturile întârziate într-o lună.</p></details>
+        <details><summary>Mai există obligația e-Factura dacă am CNP?</summary><p>Nu, de la 1 iunie 2026 furnizorii care se identifică fiscal prin CNP nu mai au obligația de transmitere, potrivit Legii 88/2026. Pot opta pentru sistem și se pot înscrie în registrul opțional.</p></details>
+        <details><summary>Ce intră în baza impozabilă?</summary><p>Totalul veniturilor din clasa 7, din care se scad categoriile excluse de art. 53 din Codul fiscal: variația stocurilor, producția de imobilizări, subvenții, despăgubiri de asigurare, diferențe de curs valutar și reduceri comerciale acordate după facturare.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="surse">
+    <div class="prose">
+      <h2>Surse și metodă</h2>
+      <ul>
+        <li><a href="https://static.anaf.ro/static/3/Cluj/20260402144800_cj_micro_02apr2026.pdf" rel="noopener">ANAF Cluj — condițiile pentru regimul micro în 2026</a>: plafon 100.000 €, cursul de la închiderea exercițiului, condiția de salariat, 90 de zile pentru firmele noi.</li>
+        <li><a href="https://www.pwc.ro/en/tax-legal/alerts/Tax-changes-adopted-by-the-Government-through-the-Omnibus-Ordinance-GEO-no-89-2025.html" rel="noopener">PwC România — GEO 89/2025</a>: cota unică de 1% de la 1 ianuarie 2026.</li>
+        <li><a href="https://static.anaf.ro/static/10/Brasov/Brasov/micro_2025.pdf" rel="noopener">ANAF Brașov — microîntreprinderea în 2025</a>: plafon 250.000 €, cote 1%/3%, prag 60.000 € și lista CAEN.</li>
+        <li><a href="https://static.anaf.ro/static/10/Brasov/Brasov/modificari_fiscale_2026.pdf" rel="noopener">ANAF Brașov — modificările fiscale 2026</a>: e-Factura B2C, registrul obligatoriu, OUG 88/2026 și exceptarea furnizorilor cu CNP de la 1 iunie 2026.</li>
+        <li><a href="https://static.anaf.ro/static/10/Brasov/Brasov/fac_electro_2026.pdf" rel="noopener">ANAF Brașov — facturarea electronică 2026</a>: 5 zile lucrătoare, amenzile pe categorii, regula celor 13 zerouri, amenda de 15% în B2B.</li>
+        <li><a href="https://static.anaf.ro/static/10/Galati/Vrancea/Modif-imp-dividende-Legea-141-25.pdf" rel="noopener">ANAF Galați — impozitul pe dividende</a>: 16% pentru dividendele distribuite de la 1 ianuarie 2026.</li>
+        <li><a href="https://contaexpertis.ro/microintreprindere-2026-plafon-conditii/" rel="noopener">ContaExpertis — plafonul 2026 în lei</a>: cursul BNR din 31 decembrie 2025, 5,0985 lei/euro, plafon 509.850 lei.</li>
+      </ul>
+      <p>Metodă: impozitul micro este 1% din veniturile introduse. Impozitul pe profit este 16% din diferența dintre venituri și cheltuieli, dacă marja este pozitivă. Dividendul net aplică 16% asupra profitului după impozitul companiei. Comparația 2025 folosește cota de 1% până la 298.446 lei și 3% peste, cu plafonul de 1.243.525 lei. Nu sunt incluse impozitul minim pe cifra de afaceri (IMCA 0,5% pentru marile companii), contribuțiile salariale, TVA și taxele locale. Verificat 4 decembrie 2026.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="cta-card">
+      <h3>Mai multe calculatoare gratuite</h3>
+      <p>Finlanda 2026, KiwiSaver din Noua Zeelandă, MyFutureFund din Irlanda și calculatoarele B2B funcționează la fel: fără cont, fără date trimise.</p>
+      <div class="cta-actions">
+        <a class="btn btn-primary" href="https://jwrkh0943-ctrl.github.io/">Deschide biblioteca de tool-uri</a>
+        <a class="btn btn-ghost" href="https://jwrkh0943-ctrl.github.io/fi-calc/">Finlanda: impozit pe salariu 2026</a>
+      </div>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>MicroFiscal RO</h4>
+        <p class="foot-note">Calculator gratuit, în browser, pentru microîntreprinderi și e-Factura. Fără cont, fără încărcare.</p>
+      </div>
+      <div>
+        <h4>Pe această pagină</h4>
+        <ul>
+          <li><a href="#calc">Calculator impozit micro</a></li>
+          <li><a href="#efactura">e-Factura B2C și amenzi</a></li>
+          <li><a href="#schimbari">Ce s-a schimbat în 2026</a></li>
+          <li><a href="#intrebari">Întrebări frecvente</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Alte tool-uri</h4>
+        <ul>
+          <li><a href="https://jwrkh0943-ctrl.github.io/">Toate tool-urile</a></li>
+          <li><a href="https://jwrkh0943-ctrl.github.io/fi-calc/">Palkkaverolaskuri FI</a></li>
+          <li><a href="https://jwrkh0943-ctrl.github.io/nz-calc/">KiwiSaver Pay Lab</a></li>
+          <li><a href="https://jwrkh0943-ctrl.github.io/ie-calc/">FutureFund Lab IE</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="legal">© 2026 MicroFiscal RO. Informații generale, nu consultanță fiscală. Cote și termene verificate 4 decembrie 2026 din documentele ANAF și legislația citată. <a href="https://jwrkh0943-ctrl.github.io/privacy.html">Confidențialitate</a> · <a href="privacy.html">Confidențialitatea site-ului</a></p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  var CAP26 = 509850;
+  var CAP25 = 1243525;
+  var PRAG25_60K = 298446;
+  var RATE_MICRO = 0.01;
+  var RATE_60_25 = 0.03;
+  var RATE_PROFIT = 0.16;
+  var RATE_DIV = 0.16;
+
+  function $(id) { return document.getElementById(id); }
+  function lei(v, dp) {
+    var d = (dp === undefined) ? 0 : dp;
+    return Number(v).toLocaleString('ro-RO', { minimumFractionDigits: d, maximumFractionDigits: d }) + ' lei';
+  }
+  function pct(v, dp) {
+    return (v * 100).toLocaleString('ro-RO', { minimumFractionDigits: dp === undefined ? 2 : dp, maximumFractionDigits: dp === undefined ? 2 : dp }) + ' %';
+  }
+  function num(id) { return Math.max(0, Number($(id).value) || 0); }
+
+  function read() {
+    var venituri = num('venituri');
+    var cheltuieli = num('cheltuieli');
+    return {
+      venituri: venituri,
+      cheltuieli: cheltuieli,
+      profit: Math.max(0, venituri - cheltuieli),
+      salariat: $('salariat').checked,
+      legat: $('legat').checked,
+      categ: $('categ').value
+    };
+  }
+
+  function compute(d) {
+    var eligible26 = d.venituri <= CAP26 && d.salariat && !d.legat;
+    var micro26 = d.venituri * RATE_MICRO;
+    var rate25 = d.venituri <= PRAG25_60K ? 0.01 : 0.03;
+    var eligible25 = d.venituri <= CAP25 && d.salariat && !d.legat;
+    var micro25 = d.venituri * rate25;
+    var profitTax = d.profit * RATE_PROFIT;
+
+    var tax26 = eligible26 ? micro26 : profitTax;
+    var tax25 = eligible25 ? micro25 : profitTax;
+
+    var afterMicro = Math.max(0, d.profit - tax26);
+    var afterProfit = Math.max(0, d.profit - profitTax);
+    var divMicro = afterMicro * RATE_DIV;
+    var divProfit = afterProfit * RATE_DIV;
+
+    return {
+      eligible26: eligible26, eligible25: eligible25,
+      micro26: micro26, micro25: micro25, rate25: rate25,
+      profitTax: profitTax, tax26: tax26, tax25: tax25,
+      afterMicro: afterMicro, afterProfit: afterProfit,
+      divMicro: divMicro, divProfit: divProfit,
+      netMicro: afterMicro - divMicro, netProfit: afterProfit - divProfit,
+      eff: d.venituri ? tax26 / d.venituri : 0,
+      margin: d.venituri ? d.profit / d.venituri : 0
+    };
+  }
+
+  function amendRange(categ) {
+    if (categ === 'mare') { return '5.000 – 10.000 lei'; }
+    if (categ === 'mijlociu') { return '2.500 – 5.000 lei'; }
+    return '1.000 – 2.500 lei';
+  }
+
+  function workingDays(fromIso, days) {
+    var d = new Date(fromIso + 'T12:00:00');
+    var added = 0;
+    while (added < days) {
+      d.setDate(d.getDate() + 1);
+      var wd = d.getDay();
+      if (wd !== 0 && wd !== 6) { added++; }
+    }
+    return d;
+  }
+
+  function roDate(d) {
+    return d.toLocaleDateString('ro-RO', { day: '2-digit', month: 'long', year: 'numeric' });
+  }
+
+  function renderDeadline() {
+    var v = $('dataFactura').value;
+    if (!v) { $('deadlineNote').textContent = 'Alege data emiterii facturii.'; return; }
+    var d5 = workingDays(v, 5);
+    var dd = new Date(v + 'T12:00:00');
+    dd.setDate(dd.getDate() + 5);
+    $('deadlineNote').innerHTML = 'Factură emisă pe ' + roDate(new Date(v + 'T12:00:00')) + ': termenul de transmitere este <b>' +
+      roDate(d5) + '</b> (5 zile lucrătoare). Sub regula veche, de 5 zile calendaristice, termenul ar fi fost ' + roDate(dd) + '. Amenda pentru întârziere: <b>' +
+      amendRange($('categ').value) + '</b>.';
+  }
+
+  function render() {
+    var d = read();
+    var c = compute(d);
+
+    $('ansTax').textContent = lei(c.tax26);
+    $('ansText').innerHTML = c.eligible26
+      ? 'Venituri ' + lei(d.venituri) + ' × 1% = ' + lei(c.micro26) + '. Impozitul pe profit ar fi ' + lei(c.profitTax) + ' la marja de ' + pct(c.margin) + '.'
+      : 'Nu îndeplinești condițiile micro pentru 2026, deci se aplică impozitul pe profit de 16%: ' + lei(c.profitTax) + '.';
+
+    $('bigTax').textContent = lei(c.tax26);
+    $('bigSub').textContent = c.eligible26 ? 'regim microîntreprindere, 1% din venituri' : 'impozit pe profit, 16%';
+    $('bigPill').textContent = c.eligible26 ? 'MICRO' : 'PROFIT';
+
+    $('kEf').textContent = pct(c.eff);
+    $('kProfit').textContent = lei(c.profitTax);
+    var diff = c.profitTax - c.micro26;
+    $('kDiff').textContent = c.eligible26 ? (diff >= 0 ? 'economie ' + lei(diff) : 'cost ' + lei(-diff)) : '—';
+    $('kBreak').textContent = '6,25 %';
+
+    $('rRate25').textContent = pct(c.rate25, 0);
+    $('rRate26').textContent = '1 %';
+    $('rMicro25').textContent = lei(c.micro25);
+    $('rMicro26').textContent = lei(c.micro26);
+    $('rProfit25').textContent = lei(c.profitTax);
+    $('rProfit26').textContent = lei(c.profitTax);
+    $('rCap25').textContent = lei(CAP25);
+    $('rCap26').textContent = lei(CAP26);
+    $('rReg25').textContent = c.eligible25 ? 'micro posibil' : 'profit 16%';
+    $('rReg26').textContent = c.eligible26 ? 'micro posibil' : 'profit 16%';
+
+    $('dProfit').textContent = lei(d.profit);
+    $('dProfit2').textContent = lei(d.profit);
+    $('dTaxMicro').textContent = lei(c.tax26);
+    $('dTaxProfit').textContent = lei(c.profitTax);
+    $('dAfterMicro').textContent = lei(c.afterMicro);
+    $('dAfterProfit').textContent = lei(c.afterProfit);
+    $('dDivMicro').textContent = lei(c.divMicro);
+    $('dDivProfit').textContent = lei(c.divProfit);
+    $('dNetMicro').textContent = lei(c.netMicro);
+    $('dNetProfit').textContent = lei(c.netProfit);
+
+    var notes = [];
+    if (d.venituri > CAP26) {
+      notes.push('Ai depășit plafonul de 509.850 lei: impozitul pe profit se aplică din trimestrul în care s-a depășit plafonul.');
+    }
+    if (!d.salariat) {
+      notes.push('Lipsește condiția de salariat, deci regimul micro nu este disponibil.');
+    }
+    if (d.legat) {
+      notes.push('Firmele legate cumulează veniturile peste plafon, deci regimul micro nu este disponibil.');
+    }
+    if (c.eligible26 && c.margin < 0.0625) {
+      notes.push('Marja ta (' + pct(c.margin) + ') este sub pragul de echilibru de 6,25 %: impozitul pe profit ar fi mai mic decât 1% din venituri.');
+    }
+    if (c.eligible26 && c.margin >= 0.0625) {
+      notes.push('Marja ta (' + pct(c.margin) + ') este peste pragul de 6,25 %, deci microul este mai avantajos decât impozitul pe profit.');
+    }
+    if (!notes.length) {
+      notes.push('Îndeplinești condițiile de micro pentru 2026.');
+    }
+    $('regimeNote').textContent = notes.join(' ');
+
+    $('plafonNote').textContent = 'Plafon 2026: 509.850 lei (100.000 € × 5,0985). Ai ' +
+      (d.venituri <= CAP26 ? 'rămas ' + lei(CAP26 - d.venituri) + ' până la plafon.' : 'depășit plafonul cu ' + lei(d.venituri - CAP26) + '.');
+
+    window.ROCalc = { compute: compute, read: read, workingDays: workingDays };
+  }
+
+  $('resetBtn').addEventListener('click', function () {
+    $('venituri').value = 450000; $('cheltuieli').value = 360000;
+    $('salariat').checked = true; $('legat').checked = false; $('categ').value = 'mic';
+    Array.prototype.forEach.call(document.querySelectorAll('.chips .chip'), function (b) {
+      b.classList.toggle('is-on', b.getAttribute('data-v') === '450000');
+    });
+    render();
+  });
+
+  $('copyBtn').addEventListener('click', function () {
+    var d = read(), c = compute(d);
+    var lines = [
+      'Micro 2026 — calcul',
+      'Venituri: ' + lei(d.venituri) + ' · cheltuieli: ' + lei(d.cheltuieli) + ' · profit: ' + lei(d.profit),
+      'Impozit micro 1%: ' + lei(c.micro26) + (c.eligible26 ? ' (aplicabil)' : ' (nu îndeplinește condițiile)'),
+      'Impozit profit 16%: ' + lei(c.profitTax),
+      'Dividend net — micro: ' + lei(c.netMicro) + ' · profit: ' + lei(c.netProfit),
+      '2025 cu aceleași cifre: cotă ' + pct(c.rate25, 0) + ', micro ' + lei(c.micro25),
+      'Verificat 4 decembrie 2026 · jwrkh0943-ctrl.github.io/ro-calc/'
+    ];
+    var text = lines.join('\n');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () {
+        $('copyBtn').textContent = 'Copiat';
+        setTimeout(function () { $('copyBtn').textContent = 'Copiază rezultatul'; }, 1800);
+      });
+    } else { window.prompt('Copiază', text); }
+  });
+
+  var q = new URLSearchParams(location.search);
+  if (q.get('venituri')) { $('venituri').value = q.get('venituri'); }
+  if (q.get('cheltuieli')) { $('cheltuieli').value = q.get('cheltuieli'); }
+  if (q.get('salariat') === '0') { $('salariat').checked = false; }
+  if (q.get('legat') === '1') { $('legat').checked = true; }
+
+  Array.prototype.forEach.call(document.querySelectorAll('.chips .chip'), function (b) {
+    if (b.getAttribute('data-v') === $('venituri').value) { b.classList.add('is-on'); }
+    b.addEventListener('click', function () {
+      $('venituri').value = b.getAttribute('data-v');
+      Array.prototype.forEach.call(document.querySelectorAll('.chips .chip'), function (x) { x.classList.remove('is-on'); });
+      b.classList.add('is-on');
+      render();
+    });
+  });
+  ['venituri', 'cheltuieli', 'salariat', 'legat', 'categ'].forEach(function (id) {
+    $(id).addEventListener('input', render);
+    $(id).addEventListener('change', render);
+  });
+  $('dataFactura').addEventListener('input', renderDeadline);
+  $('dataFactura').addEventListener('change', renderDeadline);
+  $('categ').addEventListener('change', renderDeadline);
+
+  render();
+  renderDeadline();
+})();
+</script>
+<script async src="https://jwrkh0943-ctrl.github.io/ga4.js"></script>
+<script src="https://jwrkh0943-ctrl.github.io/report-share.js"
+  data-lang="ro"
+  data-report-target="#roResult"
+  data-cta-href="https://jwrkh0943-ctrl.github.io/"
+  data-cta-label="Mai multe calculatoare gratuite"
+  data-cta-note="Fără cont, calcul în browser"></script>
+</body>
+</html>
