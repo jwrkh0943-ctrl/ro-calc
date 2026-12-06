@@ -9,4 +9,4 @@ Calculator gratuit, în browser, pentru microîntreprinderea românească în 20
 - e-Factura B2C: termen 5 zile lucrătoare, amenzi pe categorii
 - Fără cont, fără date trimise. Surse pe pagină.
 
-Live: https://jwrkh0943-ctrl.github.io/ro-calc/
+Live: https://rulecalc.io/ro-calc/
