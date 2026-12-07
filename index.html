@@ -231,7 +231,7 @@
           <label for="dataFactura">Data emiterii facturii</label>
           <div class="input-row"><input id="dataFactura" type="date" value="2026-12-04"></div>
         </div>
-        <p class="field-note" style="margin:0 0 14px">Se numără zilele lucrătoare de luni până vineri, începând cu ziua următoare emiterii. Sărbătorile legale prelungesc termenul și nu sunt incluse în acest calcul automat.</p>
+        <p class="field-note" style="margin:0 0 14px">Se numără zilele lucrătoare de luni până vineri, începând cu ziua următoare emiterii. Sâmbăta, duminica și sărbătorile legale din art. 139 Codul muncii nu se numără. Lista de sărbători acoperă anii 2025–2027.</p>
         <div class="callout" id="deadlineNote">Termenul apare aici.</div>
       </div>
 
@@ -453,15 +453,53 @@ Prag de echilibru: 1% ÷ 16% = 6,25% marjă</div>
     return '1.000 – 2.500 lei';
   }
 
+  /* Sărbători legale conform art. 139 din Codul muncii (Legea 53/2003), listă pe an,
+     ca să poată fi actualizată fără atingerea logicii de calcul. Ani acoperiți: 2025, 2026, 2027.
+     Paștele ortodox: 20 aprilie 2025, 12 aprilie 2026, 2 mai 2027 (Vinerea Mare = cu două zile
+     înainte, prima și a doua zi de Rusalii = la 49 și 50 de zile după Paște). */
+  var HOLIDAYS = {
+    2025: ['01-01','01-02','01-06','01-07','01-24','04-18','04-20','04-21','05-01','06-01','06-08','06-09','08-15','11-30','12-01','12-25','12-26'],
+    2026: ['01-01','01-02','01-06','01-07','01-24','04-10','04-12','04-13','05-01','05-31','06-01','08-15','11-30','12-01','12-25','12-26'],
+    2027: ['01-01','01-02','01-06','01-07','01-24','04-30','05-01','05-02','05-03','06-20','06-21','08-15','11-30','12-01','12-25','12-26']
+  };
+  var HOLIDAY_YEARS = Object.keys(HOLIDAYS).map(Number);
+
+  function isoDay(d) {
+    var m = d.getMonth() + 1, day = d.getDate();
+    return (m < 10 ? '0' + m : m) + '-' + (day < 10 ? '0' + day : day);
+  }
+
+  function isHoliday(d) {
+    var list = HOLIDAYS[d.getFullYear()];
+    return !!list && list.indexOf(isoDay(d)) !== -1;
+  }
+
+  function holidayDataCovered(years) {
+    for (var i = 0; i < years.length; i++) {
+      if (HOLIDAY_YEARS.indexOf(years[i]) === -1) { return false; }
+    }
+    return true;
+  }
+
   function workingDays(fromIso, days) {
     var d = new Date(fromIso + 'T12:00:00');
     var added = 0;
     while (added < days) {
       d.setDate(d.getDate() + 1);
       var wd = d.getDay();
-      if (wd !== 0 && wd !== 6) { added++; }
+      if (wd !== 0 && wd !== 6 && !isHoliday(d)) { added++; }
     }
     return d;
+  }
+
+  function holidaysBetween(fromDate, toDate) {
+    var out = [], d = new Date(fromDate.getTime());
+    while (d < toDate) {
+      d.setDate(d.getDate() + 1);
+      var wd = d.getDay();
+      if (wd !== 0 && wd !== 6 && isHoliday(d)) { out.push(new Date(d.getTime())); }
+    }
+    return out;
   }
 
   function roDate(d) {
@@ -471,12 +509,19 @@ Prag de echilibru: 1% ÷ 16% = 6,25% marjă</div>
   function renderDeadline() {
     var v = $('dataFactura').value;
     if (!v) { $('deadlineNote').textContent = 'Alege data emiterii facturii.'; return; }
+    var start = new Date(v + 'T12:00:00');
     var d5 = workingDays(v, 5);
     var dd = new Date(v + 'T12:00:00');
     dd.setDate(dd.getDate() + 5);
-    $('deadlineNote').innerHTML = 'Factură emisă pe ' + roDate(new Date(v + 'T12:00:00')) + ': termenul de transmitere este <b>' +
-      roDate(d5) + '</b> (5 zile lucrătoare). Sub regula veche, de 5 zile calendaristice, termenul ar fi fost ' + roDate(dd) + '. Amenda pentru întârziere: <b>' +
-      amendRange($('categ').value) + '</b>.';
+    var skipped = holidaysBetween(start, d5);
+    var covered = holidayDataCovered([start.getFullYear(), d5.getFullYear()]);
+    var skipText = skipped.length
+      ? ' Sărbători legale sărite: <b>' + skipped.map(roDate).join(', ') + '</b>.'
+      : ' În interval nu cade nicio sărbătoare legală.';
+    $('deadlineNote').innerHTML = 'Factură emisă pe ' + roDate(start) + ': termenul de transmitere este <b>' +
+      roDate(d5) + '</b> (5 zile lucrătoare).' + skipText + ' Sub regula veche, de 5 zile calendaristice, termenul ar fi fost ' + roDate(dd) + '. Amenda pentru întârziere: <b>' +
+      amendRange($('categ').value) + '</b>.' +
+      (covered ? '' : ' Atenție: pentru unul dintre anii din interval lista sărbătorilor legale nu este încă inclusă, deci termenul afișat poate fi cu câteva zile mai devreme.');
   }
 
   function render() {
@@ -544,7 +589,7 @@ Prag de echilibru: 1% ÷ 16% = 6,25% marjă</div>
     $('plafonNote').textContent = 'Plafon 2026: 509.850 lei (100.000 € × 5,0985). Ai ' +
       (d.venituri <= CAP26 ? 'rămas ' + lei(CAP26 - d.venituri) + ' până la plafon.' : 'depășit plafonul cu ' + lei(d.venituri - CAP26) + '.');
 
-    window.ROCalc = { compute: compute, read: read, workingDays: workingDays };
+    window.ROCalc = { compute: compute, read: read, workingDays: workingDays, HOLIDAYS: HOLIDAYS };
   }
 
   $('resetBtn').addEventListener('click', function () {
