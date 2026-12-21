@@ -73,6 +73,22 @@
 .g-calc{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(128,128,128,.4);border-radius:10px;padding:9px 14px;text-decoration:none;color:inherit;font-weight:700;font-size:15px;margin:14px 0}
 </style>
 <script async src="https://rulecalc.io/ga4.js"></script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"Plafonul de 100.000 € se calculează pe cifra de afaceri sau pe baza impozabilă?","acceptedAnswer":{"@type":"Answer","text":"Pe cifra de afaceri definită conform reglementărilor contabile, cumulată cu veniturile întreprinderilor legate. OUG 8/2026 a înlocuit baza impozabilă din art. 53 cu cifra de afaceri, atât la verificarea de la 31 decembrie 2025, cât și la verificarea din cursul anului fiscal. În lei, plafonul este 509.850 lei, la cursul BNR de 5,0985 lei/euro de la 31 decembrie 2025."}},
+    {"@type":"Question","name":"Am depășit plafonul în mai. Din ce trimestru plătesc impozit pe profit?","acceptedAnswer":{"@type":"Answer","text":"Din trimestrul în care venitul cumulat de la 1 ianuarie a depășit 509.850 lei. Trimestrele anterioare rămân impozitate cu 1%. Ieșirea se comunică la ANAF în 15 zile, prin declarația de mențiuni (formularul 700). Nu se așteaptă 1 ianuarie al anului următor."}},
+    {"@type":"Question","name":"Pot reveni la micro dacă am fost pe profit în 2025?","acceptedAnswer":{"@type":"Answer","text":"Da. OUG 8/2026 a eliminat condiția ca firma să nu fi fost micro după 1 ianuarie 2023. Din 2026 se poate reveni la regimul micro ori de câte ori sunt îndeplinite condițiile legale la 31 decembrie al anului precedent, indiferent dacă firma a mai fost micro. Este schimbarea care contează pentru firmele care au ieșit din regim în 2024 sau 2025 din cauza plafonului vechi."}},
+    {"@type":"Question","name":"Ce se întâmplă dacă pleacă singurul salariat?","acceptedAnswer":{"@type":"Answer","text":"Ai 30 de zile să angajezi un alt salariat, cu contract individual de muncă pe durată nedeterminată sau pe durată determinată de cel puțin 12 luni. Dacă nu angajezi în acest termen, firma datorează impozit pe profit din trimestrul următor celui în care a încetat raportul de muncă. Un concediu medical cumulat de peste 30 de zile pe an produce același efect, din trimestrul următor."}},
+    {"@type":"Question","name":"Firma nouă cât timp are pentru primul salariat?","acceptedAnswer":{"@type":"Answer","text":"90 de zile de la data înregistrării, conform OUG 8/2026 — termenul anterior era de 30 de zile. Firma poate opta pentru impozitul pe veniturile microîntreprinderilor din primul an fiscal dacă angajează salariatul în acest interval. Dacă nu angajează, datorează impozit pe profit din trimestrul următor celui în care expiră cele 90 de zile."}},
+    {"@type":"Question","name":"Dividendele din profitul unei microîntreprinderi se impozitează cu 16%?","acceptedAnswer":{"@type":"Answer","text":"Da. Legea 141/2025 a majorat cota de impozit pe dividende de la 10% la 16% pentru dividendele distribuite începând cu 1 ianuarie 2026. Impozitul este final, se reține la sursă de firmă și se plătește până la data de 25 inclusiv a lunii următoare celei în care se face plata. Pentru dividendele distribuite pe baza situațiilor interimare din 2025 rămâne cota de 10%."}},
+    {"@type":"Question","name":"Facturile către persoane fizice se transmit în e-Factura?","acceptedAnswer":{"@type":"Answer","text":"Da, din 1 ianuarie 2025, indiferent dacă firma este sau nu plătitoare de TVA. Din 1 ianuarie 2026 termenul este același ca la B2B: 5 zile lucrătoare de la data emiterii, dar nu mai târziu de 5 zile lucrătoare de la termenul legal de emitere. Dacă persoana fizică nu se identifică printr-un cod fiscal, factura se emite cu un cod de 13 cifre de zero. Transmiterea este o raportare — clientul primește factura pe canalul obișnuit."}},
+    {"@type":"Question","name":"Cum se numără cele 5 zile lucrătoare și ce amendă risc dacă întârzii?","acceptedAnswer":{"@type":"Answer","text":"După Regulamentul (CEE, Euratom) nr. 1182/71: ziua emiterii nu se numără, iar zilele de sâmbătă, duminică și sărbătorile legale nu sunt zile lucrătoare. O factură emisă vineri, 27 noiembrie 2026, are termen marți, 8 decembrie, pentru că 30 noiembrie și 1 decembrie sunt sărbători legale. Amenda pentru întârziere se aplică o singură dată pe lună calendaristică, indiferent de numărul facturilor: 1.000–2.500 lei pentru celelalte persoane juridice și persoane fizice, 2.500–5.000 lei pentru contribuabilii mijlocii, 5.000–10.000 lei pentru cei mari. O factură B2B emisă complet în afara sistemului se sancționează însă cu 15% din valoarea facturii."}}
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -101,8 +117,6 @@
   <nav class="g-nav" aria-label="Paginile ghidului">
     <a href="./">Calculator</a>
     <a href="./micro-2026-ghid.html" aria-current="page">Ghid</a>
-    <a href="./micro-2026-exemple.html">Exemple calculate</a>
-    <a href="./micro-2026-intrebari.html">Întrebări</a>
   </nav>
 </section>
 
@@ -148,7 +162,121 @@
   <p>Din 1 ianuarie 2026 termenul de transmitere în RO e-Factura este de <b>5 zile lucrătoare de la data emiterii</b>, dar nu mai târziu de 5 zile lucrătoare de la termenul legal de emitere — data de 15 a lunii următoare celei în care a avut loc livrarea sau prestarea. Regula se aplică identic în B2B și în B2C, iar calculul se face după Regulamentul (CEE, Euratom) nr. 1182/71: ziua emiterii nu se numără, iar sâmbetele, duminicile și sărbătorile legale nu sunt zile lucrătoare.</p>
   <p>Facturile către persoane fizice se transmit din 1 ianuarie 2025, indiferent dacă firma este sau nu plătitoare de TVA. Dacă persoana fizică nu se identifică printr-un cod fiscal, factura se emite cu un cod format din 13 cifre de zero. Transmiterea este o raportare: clientul primește în continuare factura pe canalul obișnuit.</p>
   <p>Atenție la sancțiuni, pentru că sunt două categorii diferite. O factură B2B emisă în afara sistemului se sancționează cu <b>15% din valoarea facturii</b>. Întârzierea la transmitere se sancționează <b>o singură dată pe lună calendaristică</b>, oricâte facturi ar fi întârziate: 5.000–10.000 lei pentru contribuabilii mari, 2.500–5.000 lei pentru cei mijlocii și 1.000–2.500 lei pentru celelalte persoane juridice și persoanele fizice. Zece facturi întârziate în octombrie înseamnă o singură contravenție, nu zece.</p>
-  <p>Calculează-ți impozitul în <a href="./">calculator</a>, vezi <a href="./micro-2026-exemple.html">trei firme comparate</a> și citește <a href="./micro-2026-intrebari.html">întrebările frecvente</a>.</p>
+  <p>Calculează-ți impozitul în <a href="./">calculator</a>, veziși citește.</p>
+</section>
+
+
+<!-- Stage2 merge: ro-calc/micro-2026-exemple.html -->
+<div id="examples">
+<section class="g-sec g-prose">
+  <h2>Regula care decide totul: 6,25%</h2>
+  <p>Impozitul micro este 1% din venituri. Impozitul pe profit este 16% din profit. Cele două sunt egale când profitul reprezintă 6,25% din venituri, pentru că 1% ÷ 16% = 6,25%. Peste această marjă, micro costă mai puțin; sub ea, impozitul pe profit costă mai puțin — cu condiția ca firma să îndeplinească în continuare condițiile de micro ca să aibă de ales.</p>
+  <p>Marja se calculează pe profitul brut, înainte de impozit, și nu ține cont de dividende. La pasul dividendelor, diferența se micșorează, pentru că ambele regimuri ajung la aceeași cotă de 16% reținută la sursă.</p>
+</section>
+<section class="g-sec g-prose">
+  <h2>Firma 1 — marjă mare: venituri 400.000 lei, cheltuieli 300.000 lei</h2>
+  <p>Comerț cu marjă de 25%, un salariat, fără firme legate.</p>
+  <ol class="g-step">
+    <li><b>Profit brut.</b> 400.000 − 300.000 = <b>100.000 lei</b>.</li>
+    <li><b>Impozit micro.</b> 400.000 × 1% = <b>4.000 lei</b>.</li>
+    <li><b>Impozit pe profit.</b> 100.000 × 16% = <b>16.000 lei</b>.</li>
+    <li><b>Economie micro.</b> 16.000 − 4.000 = <b>12.000 lei</b> pe an.</li>
+    <li><b>După dividende.</b> Micro: 96.000 − 15.360 = <b>80.640 lei</b> net. Profit: 84.000 − 13.440 = <b>70.560 lei</b> net. Diferența rămasă: 10.080 lei.</li>
+  </ol>
+  <p>La această marjă, micro este clar mai ieftin. Observă însă că din economia de 12.000 lei ajung la asociat 10.080 lei: 1.920 lei se pierd pentru că dividendul este mai mare și, deci, impozitul de 16% pe el este mai mare.</p>
+</section>
+<section class="g-sec g-prose">
+  <h2>Firma 2 — marjă aproape de prag: venituri 450.000 lei, cheltuieli 420.000 lei</h2>
+  <ol class="g-step">
+    <li><b>Profit brut.</b> 30.000 lei, adică <b>6,67%</b> din venituri.</li>
+    <li><b>Impozit micro.</b> 4.500 lei.</li>
+    <li><b>Impozit pe profit.</b> 4.800 lei.</li>
+    <li><b>Diferență.</b> 300 lei în favoarea micro.</li>
+  </ol>
+  <p>Marja este cu 0,42 puncte peste prag, iar avantajul micro s-a topit de la 12.000 lei la 300 lei. O firmă în această zonă nu are un răspuns „corect" general: diferența este mai mică decât costul contabilului care face comparația. Ce contează aici este că regimul micro nu se poate alege liber dacă firma trece peste plafon sau rămâne fără salariat — deci decizia practică este despre condiții, nu despre cei 300 de lei.</p>
+</section>
+<section class="g-sec g-prose">
+  <h2>Firma 3 — marjă mică: venituri 300.000 lei, cheltuieli 285.000 lei</h2>
+  <ol class="g-step">
+    <li><b>Profit brut.</b> 15.000 lei, adică <b>5%</b> din venituri.</li>
+    <li><b>Impozit micro.</b> 3.000 lei.</li>
+    <li><b>Impozit pe profit.</b> 2.400 lei.</li>
+    <li><b>Economie la impozitul pe profit.</b> 600 lei.</li>
+    <li><b>După dividende.</b> Micro: 12.000 − 1.920 = 10.080 lei net. Profit: 12.600 − 2.016 = <b>10.584 lei</b> net.</li>
+  </ol>
+  <p>Sub prag, impozitul pe profit este mai mic — dar firma nu poate „alege" profitul dacă vrea să rămână micro: regimul se aplică din oficiu cât timp condițiile sunt îndeplinite. Ce poate face este să verifice dacă mai îndeplinește condițiile și, dacă nu, să intre pe profit din trimestrul corespunzător.</p>
+</section>
+<section class="g-sec g-prose">
+  <h2>Firma 4 — peste plafon: venituri 600.000 lei</h2>
+  <ol class="g-step">
+    <li><b>Plafonul 2026.</b> 100.000 € × 5,0985 = <b>509.850 lei</b>. Veniturile de 600.000 lei îl depășesc.</li>
+    <li><b>Consecința.</b> Impozitul pe profit se aplică <b>din trimestrul în care cumulatul a depășit plafonul</b>, nu de la 1 ianuarie anul următor. Trimestrele de dinainte rămân la 1%.</li>
+    <li><b>Calculul pe an.</b> Cu cheltuieli de 500.000 lei, profitul este 100.000 lei, iar impozitul pe profit <b>16.000 lei</b> — de patru ori mai mult decât cei 6.000 lei pe care i-ar fi plătit la micro pe aceleași venituri.</li>
+    <li><b>Comunicarea.</b> Ieșirea din regim se comunică la ANAF în 15 zile, prin declarația de mențiuni (formularul 700).</li>
+  </ol>
+  <p>Un detaliu care se schimbă în 2026: ieșirea nu mai este definitivă. După OUG 8/2026, firma poate reveni la micro într-un an următor dacă la 31 decembrie îndeplinește din nou toate condițiile. Cine a trecut pe profit în 2024 sau 2025 pentru că depășise plafonul are acum o cale de întoarcere, dacă veniturile au scăzut.</p>
+</section>
+<section class="g-sec g-prose">
+  <h2>Cele patru firme, într-un tabel</h2>
+  <div class="g-tbl-wrap"><table class="g-tbl">
+    <thead><tr><th>Firma</th><th class="r">Venituri</th><th class="r">Profit</th><th class="r">Marjă</th><th class="r">Micro 1%</th><th class="r">Profit 16%</th><th class="r">Net după dividende (micro / profit)</th></tr></thead>
+    <tbody>
+      <tr><td>1. Comerț</td><td class="r">400.000</td><td class="r">100.000</td><td class="r">25,0%</td><td class="r">4.000</td><td class="r">16.000</td><td class="r">80.640 / 70.560</td></tr>
+      <tr><td>2. Servicii</td><td class="r">450.000</td><td class="r">30.000</td><td class="r">6,67%</td><td class="r">4.500</td><td class="r">4.800</td><td class="r">21.420 / 21.168</td></tr>
+      <tr><td>3. Marfă cu marjă mică</td><td class="r">300.000</td><td class="r">15.000</td><td class="r">5,0%</td><td class="r">3.000</td><td class="r">2.400</td><td class="r">10.080 / 10.584</td></tr>
+      <tr><td>4. Peste plafon</td><td class="r">600.000</td><td class="r">100.000</td><td class="r">16,7%</td><td class="r">nu se aplică</td><td class="r">16.000</td><td class="r">— / 70.560</td></tr>
+    </tbody>
+  </table></div>
+  <p class="g-small">Valori în lei, pe an. Impozit pe dividende 16% aplicat pe profitul rămas după impozit. Firma 4 nu mai este eligibilă pentru micro din trimestrul în care a depășit 509.850 lei; cifra din tabel arată anul întreg pe profit, pentru comparație.</p>
+</section>
+<section class="g-sec g-prose">
+  <h2>Pasul care lipsește din majoritatea calculelor: e-Factura</h2>
+  <p>O factură emisă marți, 15 decembrie 2026, trebuie transmisă în RO e-Factura în <b>5 zile lucrătoare</b>: 16, 17, 18, 21 și 22 decembrie — deci termenul este <b>marți, 22 decembrie 2026</b>. Sub regula veche, de 5 zile calendaristice, termenul ar fi fost 20 decembrie, adică duminică.</p>
+  <p>Pentru o factură emisă vineri, 27 noiembrie 2026, socoteala se schimbă: 30 noiembrie (Sfântul Andrei) și 1 decembrie (Ziua Națională) sunt sărbători legale, deci zilele lucrătoare sunt 2, 3, 4, 7 și 8 decembrie, iar termenul devine <b>marți, 8 decembrie</b>. Exact cazul în care o socoteală pe degete dă o zi greșită.</p>
+  <p>Amenda pentru întârziere se aplică o dată pe lună calendaristică: 1.000–2.500 lei pentru o firmă mică, indiferent câte facturi au întârziat în luna respectivă. O factură B2B emisă complet în afara sistemului costă însă 15% din valoarea ei, ceea ce este o cu totul altă ordine de mărime.</p>
+  <p>Vezi <a href="./micro-2026-ghid.html">ghidul</a> pentru condiții și surse, și <a href="#faq">întrebările</a> pentru cazurile care nu intră în exemple.</p>
+</section>
+</div>
+
+<!-- Stage2 merge: ro-calc/micro-2026-intrebari.html -->
+<section class="g-sec g-prose g-faq" id="faq">
+  <h2>Întrebări frecvente</h2>
+
+  <details open><summary>Plafonul de 100.000 € se calculează pe cifra de afaceri sau pe baza impozabilă?</summary>
+    <p>Pe cifra de afaceri definită conform reglementărilor contabile, cumulată cu veniturile întreprinderilor legate. OUG 8/2026 a înlocuit baza impozabilă din art. 53 cu cifra de afaceri, atât la verificarea de la 31 decembrie 2025, cât și la verificarea din cursul anului fiscal. În lei, plafonul este 509.850 lei, la cursul BNR de 5,0985 lei/euro de la 31 decembrie 2025.</p>
+  </details>
+
+  <details><summary>Am depășit plafonul în mai. Din ce trimestru plătesc impozit pe profit?</summary>
+    <p>Din trimestrul în care venitul cumulat de la 1 ianuarie a depășit 509.850 lei. Trimestrele anterioare rămân impozitate cu 1%. Ieșirea se comunică la ANAF în 15 zile, prin declarația de mențiuni (formularul 700). Nu se așteaptă 1 ianuarie al anului următor.</p>
+  </details>
+
+  <details><summary>Pot reveni la micro dacă am fost pe profit în 2025?</summary>
+    <p>Da. OUG 8/2026 a eliminat condiția ca firma să nu fi fost micro după 1 ianuarie 2023. Din 2026 se poate reveni la regimul micro ori de câte ori sunt îndeplinite condițiile legale la 31 decembrie al anului precedent, indiferent dacă firma a mai fost micro. Este schimbarea care contează pentru firmele care au ieșit din regim în 2024 sau 2025 din cauza plafonului vechi.</p>
+  </details>
+
+  <details><summary>Ce se întâmplă dacă pleacă singurul salariat?</summary>
+    <p>Ai 30 de zile să angajezi un alt salariat, cu contract individual de muncă pe durată nedeterminată sau pe durată determinată de cel puțin 12 luni. Dacă nu angajezi în acest termen, firma datorează impozit pe profit din trimestrul următor celui în care a încetat raportul de muncă. Un concediu medical cumulat de peste 30 de zile pe an produce același efect, din trimestrul următor.</p>
+  </details>
+
+  <details><summary>Firma nouă cât timp are pentru primul salariat?</summary>
+    <p>90 de zile de la data înregistrării, conform OUG 8/2026 — termenul anterior era de 30 de zile. Firma poate opta pentru impozitul pe veniturile microîntreprinderilor din primul an fiscal dacă angajează salariatul în acest interval. Dacă nu angajează, datorează impozit pe profit din trimestrul următor celui în care expiră cele 90 de zile.</p>
+  </details>
+
+  <details><summary>Dividendele din profitul unei microîntreprinderi se impozitează cu 16%?</summary>
+    <p>Da. Legea 141/2025 a majorat cota de impozit pe dividende de la 10% la 16% pentru dividendele distribuite începând cu 1 ianuarie 2026. Impozitul este final, se reține la sursă de firmă și se plătește până la data de 25 inclusiv a lunii următoare celei în care se face plata. Pentru dividendele distribuite pe baza situațiilor interimare din 2025 rămâne cota de 10%.</p>
+  </details>
+
+  <details><summary>Facturile către persoane fizice se transmit în e-Factura?</summary>
+    <p>Da, din 1 ianuarie 2025, indiferent dacă firma este sau nu plătitoare de TVA. Din 1 ianuarie 2026 termenul este același ca la B2B: 5 zile lucrătoare de la data emiterii, dar nu mai târziu de 5 zile lucrătoare de la termenul legal de emitere. Dacă persoana fizică nu se identifică printr-un cod fiscal, factura se emite cu un cod de 13 cifre de zero. Transmiterea este o raportare — clientul primește factura pe canalul obișnuit.</p>
+  </details>
+
+  <details><summary>Cum se numără cele 5 zile lucrătoare și ce amendă risc dacă întârzii?</summary>
+    <p>După Regulamentul (CEE, Euratom) nr. 1182/71: ziua emiterii nu se numără, iar zilele de sâmbătă, duminică și sărbătorile legale nu sunt zile lucrătoare. O factură emisă vineri, 27 noiembrie 2026, are termen marți, 8 decembrie, pentru că 30 noiembrie și 1 decembrie sunt sărbători legale. Amenda pentru întârziere se aplică o singură dată pe lună calendaristică, indiferent de numărul facturilor: 1.000–2.500 lei pentru celelalte persoane juridice și persoane fizice, 2.500–5.000 lei pentru contribuabilii mijlocii, 5.000–10.000 lei pentru cei mari. O factură B2B emisă complet în afara sistemului se sancționează însă cu 15% din valoarea facturii.</p>
+  </details>
+</section>
+<section class="g-sec g-prose">
+  <h2>De unde începi</h2>
+  <p>Calculează-ți impozitul în <a href="./">calculator</a>, vezi <a href="#examples">patru firme cu marje diferite</a> și citește <a href="./micro-2026-ghid.html">ghidul</a> pentru condiții, termene și sursele oficiale ANAF.</p>
 </section>
 
 <section class="g-sec g-prose" id="surse">
